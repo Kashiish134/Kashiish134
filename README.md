@@ -31,8 +31,8 @@ Along the way I've been learning to lead small teams and deliver projects on tim
  <br/>
 
 <br/>
-🛠️ Featured Projects
-👁️ AI CCTV Surveillance Dashboard (Object Detection)
+🛠️ Featured Projects<br>
+AI CCTV Surveillance (Object Detection)
 
 A safety-monitoring dashboard with login, monitoring tabs, and image-based object detection with bounding-box overlays. The FastAPI + YOLO (Ultralytics) backend detects objects in uploaded images and stores detections and safety alerts in MySQL, powering a real-time alerts view.
 
