@@ -8,7 +8,7 @@ I'm currently pursuing my Master of Computer Applications and I practise DSA �
 🎓 Pursuing MCA at Guru Gobind Singh Indraprastha University (Vivekananda Institute of Professional Studies), 2025 – 2027
 💼 Previously interned at Jindal Steel & Power Ltd. (Apr – Jun 2025) and at Compsoft Technologies (ML with Python)
 🔭 Currently building AI-powered web apps with Next.js, React and FastAPI
-🌱 Currently learning [e.g., Deep Learning, System Design, TypeScript]
+🌱 Currently learning [Deep Learning, System Design, TypeScript]
 💬 Ask me about React / Next.js, FastAPI, YOLO object detection, MySQL and building dashboards
 🤝 Open to internships, full-time roles, hackathon teams and collaborations
 📍 Based in Delhi, India
@@ -36,7 +36,6 @@ AI CCTV Surveillance (Object Detection)
 
 A safety-monitoring dashboard with login, monitoring tabs, and image-based object detection with bounding-box overlays. The FastAPI + YOLO (Ultralytics) backend detects objects in uploaded images and stores detections and safety alerts in MySQL, powering a real-time alerts view.
 
-Show Image Show Image Show Image Show Image Show Image
 
 <br/>
 🏢 Workspace Compliance
@@ -61,7 +60,6 @@ A healthcare chatbot system built during my Machine Learning with Python interns
 
 <br/>
 💼 Experience
-Role	Where	When
 Intern (Web Development)	Jindal Steel & Power Ltd.	Apr 2025 – Jun 2025
 Machine Learning with Python Intern	Compsoft Technologies	[DATES]
 
@@ -69,7 +67,7 @@ At Jindal Steel & Power: built internal apps (compliance forms, forward auction 
 
 <br/>
 🎓 Education
-Degree	Institute	Duration
+
 Master of Computer Applications (MCA)	Guru Gobind Singh Indraprastha University, Vivekananda Institute of Professional Studies	Sep 2025 – Jun 2027
 Bachelor of Computer Applications (BCA)	Delhi Skills and Entrepreneurship University, Kasturba DSEU Pitampura	Dec 2022 – Jun 2025
 <br/>
